@@ -1,5 +1,5 @@
 # ==========================================
-# PYTHON PROGRAMMING TUTORIAL
+# PYTHON PROGRAMMING MENU
 # ==========================================
 
 
@@ -10,7 +10,7 @@ def main():
 
         # Displays the title and menu options
         print("\n======================================")
-        print("\tPYTHON PROGRAMMING TUTORIAL")
+        print("\tPYTHON PROGRAMMING MENU")
         print("======================================")
         print("[1] Output Display")
         print("[2] Variable")

@@ -14,7 +14,7 @@ def main():
         print("======================================")
         print("[1] Output Display")
         print("[2] Variable")
-        print("[3] Mathematics Operations")
+        print("[3] Arithmetic Operations")
         print("[4] Conditional Statements")
         print("[5] Looping")
         print("[6] List Operations")

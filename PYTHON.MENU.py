@@ -46,7 +46,7 @@ def main():
 
         elif select == 7:
             # Displays a thank-you message
-            print("\nThank you for using Python Programming Tutorial!")
+            print("\nThank you!")
 
             # break stops the main menu loop
             break
